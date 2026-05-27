@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Passez votre commande sur Decor Your Home">
+    <title>Commande - DÉCOREZ VOTRE MAISON</title>
+    <link rel="stylesheet" href="../style/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>DÉCOREZ VOTRE MAISON</h1>
+        <nav>
+            <a href="../index.html">ACCUEIL</a>
+            <a href="produits.html">PRODUITS</a>
+            <a href="inscription.html">INSCRIPTION</a>
+            <a href="connexion.html">CONNEXION</a>
+        </nav>
+    </header>
+
+    <main class="page-commande">
+        <section class="commande-box" aria-label="Formulaire de commande">
+            <h2>Passer une commande</h2>
+
+            <form onsubmit="commander(); return false;">
+
+                <label for="nom">Nom complet :</label>
+                <input type="text" id="nom" placeholder="Votre nom" required>
+
+                <label for="telephone">Téléphone :</label>
+                <input type="tel" id="telephone" placeholder="05XXXXXXXX" required>
+
+                <label for="adresse">Adresse de livraison :</label>
+                <input type="text" id="adresse" placeholder="Votre adresse complète" required>
+
+                <label for="produit">Produit :</label>
+                <select id="produit" required>
+                    <option value="">-- Choisir un produit --</option>
+                    <option value="Canapé beige moderne">Canapé beige moderne</option>
+                    <option value="Table à manger moderne">Table à manger moderne</option>
+                    <option value="Meuble rangement bois">Meuble rangement bois</option>
+                    <option value="Lit moderne confortable">Lit moderne confortable</option>
+                </select>
+
+                <button type="submit">Commander</button>
+            </form>
+
+            <p id="messageCommande"></p>
+        </section>
+    </main>
+
+    <script src="../javascript/commande.js"></script>
+    
+    <footer>
+        <p>&copy; 2026 DÉCOREZ VOTRE MAISON - Tous les droits réservés</p>
+    </footer>
+</body>
+
+</html>

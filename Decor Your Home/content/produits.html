@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Découvrez nos produits - Canapés, lits, tables et rangements">
+    <title>Nos Produits - DÉCOREZ VOTRE MAISON</title>
+    <link rel="stylesheet" href="../style/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>DÉCOREZ VOTRE MAISON</h1>
+        <nav>
+            <a href="../index.html">ACCUEIL</a>
+            <a href="inscription.html">INSCRIPTION</a>
+            <a href="connexion.html">CONNEXION</a>
+            <a href="commande.html">COMMANDE</a>
+        </nav>
+    </header>
+
+    <main class="page-produits">
+        <h2>Nos Produits</h2>
+
+        <div class="filtres" role="group" aria-label="Filtres des produits">
+            <button onclick="afficherProduits('tous')">Tous</button>
+            <button onclick="afficherProduits('Canapé')">Canapés</button>
+            <button onclick="afficherProduits('table')">Tables</button>
+            <button onclick="afficherProduits('rangement')">Rangements</button>
+            <button onclick="afficherProduits('lit')">Lits</button>
+        </div>
+
+        <section id="liste-produits" class="liste-produits" aria-label="Liste des produits"></section>
+
+    </main>
+
+    <script src="../javascript/produits.js"></script>
+    
+    <footer>
+        <p>&copy; 2026 DÉCOREZ VOTRE MAISON - Tous les droits réservés</p>
+    </footer>
+</body>
+
+</html>

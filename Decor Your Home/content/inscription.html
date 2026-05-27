@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Inscrivez-vous sur Decor Your Home">
+    <title>Inscription - DÉCOREZ VOTRE MAISON</title>
+    <link rel="stylesheet" href="../style/style.css">
+</head>
+<body>
+    <header>
+        <h1>DÉCOREZ VOTRE MAISON</h1>
+        <nav>
+            <a href="../index.html">ACCUEIL</a>
+            <a href="produits.html">PRODUITS</a>
+            <a href="connexion.html">CONNEXION</a>
+            <a href="commande.html">COMMANDE</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-inscription" aria-label="Formulaire d'inscription">
+            <article class="login-box">
+                <h2>Créer un compte</h2>
+                
+                <form onsubmit="inscription(); return false;">
+                    
+                    <label for="nom">Nom :</label>
+                    <input type="text" id="nom" placeholder="Votre nom" required>
+                    
+                    <label for="prenom">Prénom :</label>
+                    <input type="text" id="prenom" placeholder="Votre prénom" required>
+                    
+                    <label for="telephone">Téléphone :</label>
+                    <input type="tel" id="telephone" placeholder="05XXXXXXXX" required>
+                    
+                    <label for="email">Email :</label>
+                    <input type="email" id="email" placeholder="Votre email" required>
+                    
+                    <label for="password">Mot de passe :</label>
+                    <input type="password" id="password" placeholder="Mot de passe (min 4 caractères)" required>
+                    
+                    <button type="submit">S'inscrire</button>
+                </form>
+
+                <p id="message"></p>
+            </article>
+        </section>
+    </main>
+
+    <script src="../javascript/auth.js"></script>
+    
+    <footer>
+        <p>&copy; 2026 DÉCOREZ VOTRE MAISON - Tous les droits réservés</p>
+    </footer>
+</body>
+</html>
